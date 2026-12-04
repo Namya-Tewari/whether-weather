@@ -9,15 +9,54 @@
 </head>
 <body>
   
-  <main class="is-flex-direction-column m-3">
+  <main class="is-flex-direction-column m-3 mt-1">
+
+    <!-- START NAV -->
+    <nav class="navbar has-background-link">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="#">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+
+        <!-- Whether Weather Header -->
+
+        <h1 class="title has-text-centered mt-3">
+    <span class="has-text-warning">Whether</span>
+    <span class="has-text-white">Weather</span>
+  </h1>
+
+        <span class="navbar-burger has-background-link" data-target="navbarMenu" aria-expanded="false">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </span>
+      </div>
+      <div id="navbarMenu" class="navbar-menu">
+        <div class="navbar-end has-background-link p-1">
+          <a class="navbar-item has-text-white">
+            Home
+          </a>
+          <a class="navbar-item has-text-white">
+            Dashboard
+          </a>
+          
+        </div>
+      </div>
+  </nav>
+  <!-- END NAV -->
+
     
-    <!-- Heading -->
-    <div class="">
+
+    
+
+  
+    <!-- Heading for Dublin -->
+    <div class="column has-text-centered m-0">
       
-      <p class="title has-text-black has-text-centered mb-0 pt-0 mt-3">
+      <p class="title is-4 has-text-black  mb-0 pt-0 mt-3">
         Dublin Weather
       </p>
-      <p class=" is-6 has-text-grey has-text-centered mt-0">
+      <p class="subtitle  is-6 has-text-grey  mt-0">
         Check out Weather for the next 7 days
       </p>
       
@@ -192,7 +231,7 @@
           <div class="card-content has-text-centered">
             <p class="title is-5 m-0">Today</p>
             <figure class="image is-96x96 p-2 p-2 mx-auto ">
-              <img src="https://www.svgrepo.com/show/538776/cloudy-day.svg" 
+              <img src="https://www.svgrepo.com/show/539032/overcast.svg" 
               alt="Image of a Sun">
             </figure>
             <p class="has-text-centered"> 9°C | 1°C</p>
@@ -316,6 +355,15 @@
 
 
      </div>
+     <footer class="footer has-background-link has-text-white">
+      <div class="container ">
+        <div class="content has-text-centered">
+          <p>
+            <img class="image is-16x16 is-inline" src="images/logo.png" alt="Wether Weather"> Whether Weather
+          </p>
+        </div>
+      </div>
+  </footer>
 
     
     
