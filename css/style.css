@@ -1,0 +1,27 @@
+.weather-card {
+    border: 1px solid rgba(156, 185, 227, 0.711);
+    background-color: white;
+}
+
+.weather-card footer{
+   
+    background-color: rgb(45, 65, 177);
+    color: white
+}
+
+.weather-card card{
+   
+    background-color: rgb(255, 255, 255);
+    
+}
+
+.inner-card{
+    box-shadow: none;
+    border: 1px solid rgba(176, 176, 176, 0.315)
+
+}
+
+.day-card{
+    background-color: white;
+    border: 1px solid rgba(119, 119, 119, 0.376)
+}
