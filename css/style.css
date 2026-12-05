@@ -1,16 +1,18 @@
 .weather-card {
     border: 1px solid rgba(156, 185, 227, 0.711);
-    background-color: rgba(210, 224, 250, 0.287);
+    background-color: white;
 }
 
 .weather-card footer{
    
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(45, 65, 177);
+    color: white
 }
 
 .weather-card card{
    
     background-color: rgb(255, 255, 255);
+    
 }
 
 .inner-card{
