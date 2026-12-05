@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="has-background-info-light" lang="en">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,41 +8,110 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css" />
 </head>
 
-<body class="is-flex-direction-column m-3 mt-1">
 
-    <!-- START NAV -->
-    <nav class="navbar has-background-link">
-      <div class="navbar-brand">
-        <a class="navbar-item" href="#">
-          <img src="images/logo.png" alt="Logo" />
-        </a>
 
-        <!-- Whether Weather Header -->
+<!-- START NAV -->
+<nav class="navbar has-background-link">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="#">
+      <img src="images/logo.png" alt="Logo" />
+    </a>
+    
+    <!-- Whether Weather Header -->
+    
+    <h1 class="title has-text-centered mt-3">
+      <span class="has-text-warning">Whether</span>
+      <span class="has-text-white">Weather</span>
+    </h1>
+    
+    <span class="navbar-burger has-background-link" data-target="navbarMenu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </span>
+  </div>
+  <div id="navbarMenu" class="navbar-menu">
+    <div class="navbar-end has-background-link p-1">
+      <a class="navbar-item has-text-white">
+        Home
+      </a>
+      <a class="navbar-item has-text-white">
+        Dashboard
+      </a>
+      
+    </div>
+  </div>
+</nav>
+<!-- END NAV -->
 
-        <h1 class="title has-text-centered mt-3">
-    <span class="has-text-warning">Whether</span>
-    <span class="has-text-white">Weather</span>
-  </h1>
+<body class="columns is-flex-direction-column m-3 mt-1"></body>
 
-        <span class="navbar-burger has-background-link" data-target="navbarMenu" aria-expanded="false">
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </span>
-      </div>
-      <div id="navbarMenu" class="navbar-menu">
-        <div class="navbar-end has-background-link p-1">
-          <a class="navbar-item has-text-white">
-            Home
-          </a>
-          <a class="navbar-item has-text-white">
-            Dashboard
-          </a>
-          
+<!-- Add a heading -->
+
+<div class="column has-text-centered m-0">
+  
+  <p class="title is-2 has-text-black   mb-0 pt-0 mt-3">
+    Dashboard
+  </p>
+  <p class="subtitle  is-6 has-text-grey  mt-0">
+    ☀️ Explore the weather today ☀️
+  </p>
+  
+</div>
+
+<div class="columns m-1">
+  
+  <div class="column is-3">
+    <section class="card has-text-centered ">
+      <p class="card-header-title is-size-4 is-centered is-capitalized mb-0 pb-0">
+        Dublin
+      </p>
+      <p class="is-size-4 is-centered is-size-7 mt-0">
+        Today's Weather
+      </p>
+
+      <div class="column is-half is-flex is-justify-content-center mx-auto">
+        <div class="card mx-auto ml-6 mr-6">
+          <div class="card-image is-flex is-justify-content-center">
+            <figure class="image is-96x96 p-2">
+              <img src="https://www.svgrepo.com/show/295667/sunny-sun.svg" alt="Image">
+            </figure>
+          </div>
+        
         </div>
+
       </div>
-  </nav>
-  <!-- END NAV -->
+      
+      <article class="card-content">
+        <a href="dublin.html" class="is-overlay" aria-label="Read more about Card Title"></a>
+      </article>
+      <footer class="card-footer ">
+       
+          <div class="column"> 
+            <p class="has-text-left has-text-weight-bold is-size-7 is-uppercase">High</p>
+            <p class="has-text-left has-text-weight-bold is-size-6">12°C</p>
+          </div>
+          <div class="column "> 
+            <p class="has-text-right has-text-weight-bold is-size-7 is-uppercase">Low</p>
+            <p class="has-text-right has-text-weight-bold is-size-6">13°C</p>
+          </div>
+     
+
+      </footer>
+      
+    </section>
+  </div>
+  
+  
+  <button class="column is-2 button is-large">Large</button>
+  <div class="column">Third column</div>
+  <div class="column">Fourth column</div>
+  <div class="column">Fifth column</div>
+  <div class="column">Sixth column</div>
+  
+</div>
+
+
 
 
 
